@@ -3,7 +3,7 @@ import {Link} from 'react-router-dom';
 const Navbar = () => {
     return(
         <nav className='bg-white shadow-sm' >
-            <div className='max-w-7xl mx-auto px-6 py-4 flex items-center justify-between'>
+            <div className='max-w-7xl mx-auto px-6 py-3 flex items-center justify-between'>
                 <Link to="/" className='text-2xl font-bold text-emerald-700'>
                     PG Finder
                 </Link>
@@ -16,12 +16,12 @@ const Navbar = () => {
                 </div>
 
                 <div className="flex gap-3">
-                    <button className="border-2 border-emerald-700 text-emerald-700 px-5 py-2 rounded-lg font-semibold hover:bg-emereld-50">
+                    <Link to="/login" className="border-2 border-emerald-700 text-emerald-700 px-5 py-2 rounded-lg font-semibold hover:bg-emerald-200">
                         Login
-                    </button>
-                    <button className="bg-emerald-700 text-white px-5 py-2 rounded-lg font-semibold hover:bg-emerald-700">
+                    </Link>
+                    <Link to="/register" className="bg-emerald-600 text-white px-5 py-2 rounded-lg font-semibold hover:bg-emerald-700">
                         Register
-                    </button>
+                    </Link>
                 </div>
             </div>
         </nav>
