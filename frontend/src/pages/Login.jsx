@@ -14,6 +14,20 @@ const Login = () => {
 
             <form className='space-y-2'>
                 <div>
+                    <label htmlFor='login-role' className='block mb-2 text-sm font-semibold text-emerald-800'>
+                        Login as
+                    </label>
+                    <select
+                        id='login-role'
+                        name='role'
+                        className='w-full border-2 border-emerald-600 bg-emerald-50 p-2 rounded-lg font-medium text-gray-900 outline-none focus:ring-2 focus:ring-emerald-500'
+                    >
+                        <option value="user">User</option>
+                        <option value="owner">Owner</option>
+                        <option value="admin">Admin</option>
+                    </select>
+                </div>
+                <div>
                     <label className='block mb-2 text-sm text-gray-900'>
                         Email address
                     </label>

@@ -32,6 +32,20 @@ const Register = () => {
                         className='w-full border border-emerald-500 p-2 rounded-lg outline-none focus:ring-1 focus:ring-emerald-500'
                     />
                 </div>
+
+                <div>
+                    <label htmlFor='register-role' className='block mb-2 text-sm font-semibold text-emerald-800'>
+                        Register as
+                    </label>
+                    <select
+                        id='register-role'
+                        name='role'
+                        className='w-full border border-emerald-500 bg-emerald-50 p-2 rounded-lg font-medium text-gray-900 outline-none focus:ring-1 focus:ring-emerald-500'
+                    >
+                        <option value="user">I am looking for PG.</option>
+                        <option value="owner">I am a PG owner.</option>
+                    </select>
+                </div>
             
                 <div>
                     <label className='block mb-2 text-sm text-gray-900'>
